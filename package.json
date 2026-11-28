@@ -1,0 +1,13 @@
+{
+  "name": "secnotes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SecNotes — a dark, cyber-themed static blog for cybersecurity write-ups. Markdown in, GitHub Pages out.",
+  "scripts": {
+    "build": "node build/build.js",
+    "preview": "npm run build && npx --yes serve docs -l 3000"
+  },
+  "dependencies": {
+    "marked": "^18.3.0"
+  }
+}
