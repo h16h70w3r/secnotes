@@ -9,7 +9,7 @@ description: "It started with a 'challan due' SMS. I analyzed the APK behind the
 It started with a text message.
 
 <figure>
-  <img src="../images/sms-campaign.jpeg" alt="The campaign SMS: a traffic challan payment alert" loading="lazy">
+  <img src="../images/ghostx-parivahan-factory/sms-campaign.jpeg" alt="The campaign SMS: a traffic challan payment alert" loading="lazy">
   <figcaption>The campaign SMS that started this — a traffic challan payment alert.</figcaption>
 </figure>
 
@@ -33,7 +33,7 @@ The answer to the second question is the interesting one. **The APK came from a 
 That certificate is the stock *debug* key that ships with the Android source tree. No developer identity, no cost to create. And a hash lookup on the outer APK turned up… nothing.
 
 <figure>
-  <img src="../images/virustotal-no-records.png" alt="VirusTotal lookup showing no public records for the APK hash" loading="lazy">
+  <img src="../images/ghostx-parivahan-factory/virustotal-no-records.png" alt="VirusTotal lookup showing no public records for the APK hash" loading="lazy">
   <figcaption>No public detection footprint for the outer hash (checked Nov 28, 2026).</figcaption>
 </figure>
 
@@ -51,17 +51,17 @@ The campaign chain is simple and it repeats:
 Here's what I captured from this thread — the sender-number OSINT, the landing page on urlscan, and the web request behind the SMS link:
 
 <figure>
-  <img src="../images/sender-number-osint.png" alt="OSINT lookup results on the sending number" loading="lazy">
+  <img src="../images/ghostx-parivahan-factory/sender-number-osint.png" alt="OSINT lookup results on the sending number" loading="lazy">
   <figcaption>OSINT on the sending number.</figcaption>
 </figure>
 
 <figure>
-  <img src="../images/urlscan-scan.png" alt="urlscan.io capture of the campaign landing page" loading="lazy">
+  <img src="../images/ghostx-parivahan-factory/urlscan-scan.png" alt="urlscan.io capture of the campaign landing page" loading="lazy">
   <figcaption>urlscan.io capture of the campaign's landing page.</figcaption>
 </figure>
 
 <figure>
-  <img src="../images/phishing-page-request.png" alt="The web request made by the campaign page" loading="lazy">
+  <img src="../images/ghostx-parivahan-factory/phishing-page-request.png" alt="The web request made by the campaign page" loading="lazy">
   <figcaption>The web request behind the SMS link — the fake payment flow, captured.</figcaption>
 </figure>
 
@@ -147,7 +147,7 @@ This is where the story changes. I had the C2, the packages, the branding string
 There it was:
 
 <figure>
-  <img src="../images/github-burner-profile.png" alt="The burner GitHub account that hosted all the builds" loading="lazy">
+  <img src="../images/ghostx-parivahan-factory/github-burner-profile.png" alt="The burner GitHub account that hosted all the builds" loading="lazy">
   <figcaption>The burner account that hosted all the builds — no name, no bio, no followers.</figcaption>
 </figure>
 
@@ -162,7 +162,7 @@ There it was:
 A burner account that *is* the factory. Public, numbered, running in the open.
 
 <figure>
-  <img src="../images/github-first-repo.png" alt="Repo #1, the first build in the series" loading="lazy">
+  <img src="../images/ghostx-parivahan-factory/github-first-repo.png" alt="Repo #1, the first build in the series" loading="lazy">
   <figcaption>Repo #1 — created the same day the account was made.</figcaption>
 </figure>
 

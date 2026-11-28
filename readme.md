@@ -56,6 +56,22 @@ Rules of thumb:
 - Omit `description` and the first paragraph becomes the excerpt
 - New tags appear in the filter bar automatically
 
+**Images:** give every post its own folder under `static/images/`, named the
+same as the post slug, and reference them with a `<figure>` block:
+
+```
+static/images/my-first-writeup/screenshot-1.png   ← post images live here
+```
+
+```html
+<figure>
+  <img src="../images/my-first-writeup/screenshot-1.png" alt="What it shows" loading="lazy">
+  <figcaption>Short caption for the screenshot.</figcaption>
+</figure>
+```
+
+After adding images, run `npm run build` — the folder is copied into the site as-is.
+
 ## Site settings
 
 Edit `config.json`: `title`, `tagline`, `author`, the meta `description`,
