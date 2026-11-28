@@ -308,6 +308,16 @@ a.tag:hover { color: var(--accent); text-decoration: none; }
 
 .post-body hr { border: none; border-top: 1px dashed var(--border-strong); margin: 36px 0; }
 .post-body img { max-width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+
+.post-body figure { margin: 0 0 26px; }
+.post-body figure img { width: 100%; height: auto; }
+.post-body figcaption {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-top: 8px;
+  text-align: center;
+}
 .post-body input[type="checkbox"] { accent-color: var(--accent); }
 
 /* ---------- footer ---------- */
